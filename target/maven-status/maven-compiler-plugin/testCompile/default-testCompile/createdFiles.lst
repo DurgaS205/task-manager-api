@@ -1,0 +1,3 @@
+com\example\taskmanager\controller\TaskControllerIntegrationTest.class
+com\example\taskmanager\controller\AuthControllerIntegrationTest.class
+com\example\taskmanager\service\TaskServiceTest.class
